@@ -19,3 +19,4 @@
 * Any **performance** limits worth mentioning?
   * Code to keep track of the number of valid guesses.
 * What **assets** (art, sound, story text) do we need?
+  * No assets
